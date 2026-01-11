@@ -1,0 +1,58 @@
+# =========================
+# Python / Virtual Env
+# =========================
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# VS Code / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Build / cache
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Python version manager
+# =========================
+.python-version
+
+# =========================
+# OPTIONAL: Ignore large ML artifacts
+# (uncomment if files are too large)
+# =========================
+# *.pkl
+# *.csv
